@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shops - CALA-CESTA</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar (same as index.html) -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <h2><i class="fas fa-shopping-basket"></i> CALA-CESTA</h2>
+      </div>
+      <ul class="nav-menu">
+        <li class="nav-item"><a href="index.html#home" class="nav-link">Home</a></li>
+        <li class="nav-item"><a href="shops.html" class="nav-link active">Shops</a></li>
+        <li class="nav-item"><a href="products.html" class="nav-link">Products</a></li>
+        <li class="nav-item"><a href="index.html#about" class="nav-link">About</a></li>
+        <li class="nav-item"><a href="index.html#contact" class="nav-link">Contact</a></li>
+        <li class="nav-item"><button class="nav-link btn-login" id="loginBtn">Login</button></li>
+      </ul>
+      <div class="nav-toggle" id="mobile-menu">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </div>
+      <div class="cart-icon">
+        <i class="fas fa-shopping-cart"></i>
+        <span class="cart-count">0</span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Shops Page Hero -->
+  <section class="shops-page-hero">
+    <div class="container">
+      <h1>All Shops in Calabanga</h1>
+      <p>Discover local sellers offering authentic Calabanga products</p>
+    </div>
+  </section>
+
+  <!-- Search & Filter -->
+  <section class="shops-filter-section">
+    <div class="container">
+      <div class="filter-container">
+        <div class="search-box">
+          <i class="fas fa-search"></i>
+          <input type="text" id="shopSearch" placeholder="Search shops...">
+        </div>
+        <select id="categoryFilter">
+          <option value="">All Categories</option>
+          <option value="delicacies">Native Delicacies</option>
+          <option value="crafts">Handicrafts</option>
+          <option value="pastries">Pastries</option>
+          <option value="souvenirs">Souvenirs</option>
+        </select>
+        <select id="ratingFilter">
+          <option value="">All Ratings</option>
+          <option value="5">5 Stars</option>
+          <option value="4">4+ Stars</option>
+        </select>
+        <button class="filter-btn" id="clearFilters">Clear</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shops Grid -->
+  <section class="shops-grid-section">
+    <div class="container">
+      <div class="shops-grid" id="shopsGrid">
+        <!-- Shops loaded dynamically -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Cart Modal (same as index.html) -->
+  <div class="cart-modal" id="cartModal"></div>
+
+  <!-- Login/Register Modal -->
+  <div class="auth-modal" id="authModal" role="dialog" aria-labelledby="authTitle">
+    <div class="auth-content">
+      <button class="close-auth" aria-label="Close modal" onclick="closeLoginModal()">
+        <i class="fas fa-times"></i>
+      </button>
+      <h3 id="authTitle">Welcome to CALA-CESTA</h3>
+      <div class="auth-tabs" role="tablist">
+        <button class="tab-btn active" data-tab="login" role="tab" aria-selected="true">Login</button>
+        <button class="tab-btn" data-tab="register" role="tab" aria-selected="false">Register</button>
+      </div>
+      <!-- Login Form -->
+      <form class="auth-form" id="loginForm" role="tabpanel">
+        <div id="loginError" class="auth-error hidden"></div>
+        <input type="email" id="loginEmail" placeholder="admin@calacesta.com" required autocomplete="email">
+        <input type="password" id="loginPassword" placeholder="password" required autocomplete="current-password">
+        <button type="submit" class="auth-submit">
+          <span class="button-text">Login</span>
+          <span class="button-loading hidden">Loading...</span>
+        </button>
+      </form>
+      <!-- Register Form -->
+      <form class="auth-form hidden" id="registerForm" role="tabpanel">
+        <input type="text" id="regName" placeholder="Full Name" required>
+        <input type="email" id="regEmail" placeholder="Email" required>
+        <input type="password" id="regPassword" placeholder="Password" required>
+        <button type="submit">Create Account</button>
+      </form>
+      <div class="auth-info">
+        <h4>Demo Login:</h4>
+        <p>admin@calacesta.com / password</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="/js/api.js"></script>
+  <script src="/js/shops.js" type="module"></script>
+  <script type="module" src="/js/script.js"></script>
+
+</body>
+</html>

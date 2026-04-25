@@ -1,0 +1,158 @@
+<!-- public/products.html -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Products - CALA-CESTA</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar with href="/products" for active state -->
+    <nav class="navbar">
+         <div class="nav-container">
+            <div class="nav-logo">
+                <h2><i class="fas fa-shopping-basket"></i> CALA-CESTA</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="shops.html" class="nav-link">Shops</a>
+                </li>
+                <li class="nav-item">
+                    <a href="products.html" class="nav-link">Products</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#login" class="nav-link btn-login">Login</a>
+                </li>
+            </ul>
+            <div class="nav-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <div class="cart-icon">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="products-hero">
+        <div class="container">
+            <h1>All Products</h1>
+            <p>Browse from Express API</p>
+        </div>
+    </section>
+
+    <!-- Filters -->
+    <section class="products-filter-section">
+        <div class="container">
+            <div class="filter-container">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="productSearch" placeholder="Search products...">
+                </div>
+                <select id="priceFilter">
+                    <option value="">All Prices</option>
+                    <option value="0-100">₱0-100</option>
+                    <option value="100-300">₱100-300</option>
+                    <option value="300+">₱300+</option>
+                </select>
+                <select id="categoryFilter">
+                    <option value="">All Categories</option>
+                    <option value="delicacies">Delicacies</option>
+                    <option value="crafts">Crafts</option>
+                    <option value="pastries">Pastries</option>
+                </select>
+                <button class="filter-btn" id="clearFilters">Clear Filters</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="products-grid-section">
+        <div class="container">
+            <div class="products-grid" id="productsGrid">
+                <!-- Loaded by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart count display -->
+    <div class="cart-icon" style="position:fixed; top:20px; right:20px;">
+        <i class="fas fa-shopping-cart"></i>
+        <span class="cart-count">0</span>
+    </div>
+<div class="auth-modal" id="authModal">
+    <div class="auth-content">
+        <div class="auth-tabs">
+            <button class="tab-btn active" data-tab="login">Login</button>
+            <button class="tab-btn" data-tab="register">Register</button>
+        </div>
+        <form class="auth-form" id="loginForm">
+            <input type="email" placeholder="Email" required>
+            <input type="password" placeholder="Password" required>
+            <button type="submit" class="auth-submit">Login</button>
+        </form>
+        <form class="auth-form hidden" id="registerForm">
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Email" required>
+            <input type="password" placeholder="Password" required>
+            <button type="submit" class="auth-submit">Register</button>
+        </form>
+        <button class="close-auth" id="closeAuth">&times;</button>
+    </div>
+</div>
+                    <!--LOGIN MODAL-->
+<div class="auth-modal" id="authModal">
+        <div class="auth-content">
+            <div class="auth-tabs">
+                <button class="tab-btn active" data-tab="login">Login</button>
+                <button class="tab-btn" data-tab="register">Register</button>
+            </div>
+            
+            <!-- Login Form -->
+            <form class="auth-form" id="loginForm">
+                <input type="email" name="email" placeholder="Email Address" required>
+                <input type="password" name="password" placeholder="Password" required>
+                <button type="submit" class="auth-submit">
+                    <span class="button-text">Login</span>
+                    <span class="button-loading hidden">
+                        
+                    </span>
+                </button>
+            </form>
+            
+            <!-- Register Form -->
+            <form class="auth-form hidden" id="registerForm">
+                <input type="text" name="fullName" placeholder="Full Name" required>
+                <input type="email" name="email" placeholder="Email Address" required>
+                <input type="password" name="password" placeholder="Password (min 6 chars)" required>
+                <button type="submit" class="auth-submit">
+                    <span class="button-text">Create Account</span>
+                    <span class="button-loading hidden">
+                        
+                    </span>
+                </button>
+            </form>
+            
+            <button class="close-auth" id="closeAuth">&times;</button>
+        </div>
+    </div>
+
+
+    <script src="/js/auth.js"></script>
+    <script src="/js/api.js"></script>
+    <script src="/js/products.js"></script>
+    <script src="/js/script.js"></script>
+</body>
+</html>

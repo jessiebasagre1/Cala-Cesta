@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CALA-CESTA - Calabanga Local Products Marketplace</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        /* Auth Modal Styles */
+       
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2><i class="fas fa-shopping-basket"></i> CALA-CESTA</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="shops.html" class="nav-link">Shops</a>
+                </li>
+                <li class="nav-item">
+                    <a href="products.html" class="nav-link">Products</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+               <!-- CHANGE THIS LINE in your nav-menu -->
+                <li class="nav-item">
+                    <button class="nav-link btn-login" id="loginBtn">
+                        <i class="fas fa-sign-in-alt"></i> Login
+                    </button>
+                </li>
+            </ul>
+            <div class="nav-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <div class="cart-icon">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">CALA-CESTA</h1>
+            <p class="hero-subtitle">Promoting Local Products of Calabanga</p>
+            <p class="hero-description">Discover authentic native delicacies, handmade crafts, and souvenir items from Calabanga's finest local sellers.</p>
+            <a href="#shops" class="cta-button">Shop Now</a>
+        </div>
+        <div class="hero-image">
+            <div class="hero-bg"></div>
+        </div>
+    </section>
+
+    <!-- Featured Shops Section -->
+    <section id="shops" class="shops-section">
+        <div class="container">
+            <h2 class="section-title">Featured Shops</h2>
+            <div class="shops-grid">
+                <div class="shop-card">
+                    <div class="shop-image">
+                        <img src="https://images.unsplash.com/photo-1571877226796-aac4d099ded8?w=400&h=300&fit=crop" alt="Lola's Delicacies">
+                    </div>
+                    <div class="shop-info">
+                        <h3>Lola's Native Delicacies</h3>
+                        <p>Authentic Bicolano sweets and treats</p>
+                        <div class="shop-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>4.9 (127)</span>
+                        </div>
+                        <div class="shop-location"><i class="fas fa-map-marker-alt"></i> Calabanga Central</div>
+                        <button class="visit-shop-btn">Visit Shop</button>
+                    </div>
+                </div>
+                <div class="shop-card popular">
+                    <div class="popular-badge">POPULAR</div>
+                    <div class="shop-image">
+                        <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&h=300&fit=crop" alt="Kuya's Crafts">
+                    </div>
+                    <div class="shop-info">
+                        <h3>Kuya's Handicrafts</h3>
+                        <p>Handmade abaca products & souvenirs</p>
+                        <div class="shop-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>4.8 (89)</span>
+                        </div>
+                        <div class="shop-location"><i class="fas fa-map-marker-alt"></i> Calabanga Market</div>
+                        <button class="visit-shop-btn">Visit Shop</button>
+                    </div>
+                </div>
+                <div class="shop-card">
+                    <div class="shop-image">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?w=400&h=300&fit=crop" alt="Tita's Sweets">
+                    </div>
+                    <div class="shop-info">
+                        <h3>Tita's Pastries</h3>
+                        <p>Freshly baked native cakes</p>
+                        <div class="shop-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>4.7 (56)</span>
+                        </div>
+                        <div class="shop-location"><i class="fas fa-map-marker-alt"></i> San Roque</div>
+                        <button class="visit-shop-btn">Visit Shop</button>
+                    </div>
+                </div>
+                <div class="shop-card">
+                    <div class="shop-image">
+                        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3133?w=400&h=300&fit=crop" alt="Mang Ben's">
+                    </div>
+                    <div class="shop-info">
+                        <h3>Mang Ben's Piaya</h3>
+                        <p>Traditional Bicol piaya & snacks</p>
+                        <div class="shop-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>4.6 (34)</span>
+                        </div>
+                        <div class="shop-location"><i class="fas fa-map-marker-alt"></i> Poblacion</div>
+                        <button class="visit-shop-btn">Visit Shop</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="products-section">
+        <div class="container">
+            <h2 class="section-title">Featured Products</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1571877226796-aac4d099ded8?w=300&h=300&fit=crop" alt="Pili Nut Brittle">
+                        <div class="add-to-cart"><i class="fas fa-plus"></i></div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Pili Nut Brittle</h3>
+                        <p>Lola's Native Delicacies</p>
+                        <div class="price">₱150</div>
+                        <button class="add-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?w=300&h=300&fit=crop" alt="Abaca Basket">
+                        <div class="add-to-cart"><i class="fas fa-plus"></i></div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Abaca Basket</h3>
+                        <p>Kuya's Handicrafts</p>
+                        <div class="price">₱450</div>
+                        <button class="add-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3133?w=300&h=300&fit=crop" alt="Bicol Express Cake">
+                        <div class="add-to-cart"><i class="fas fa-plus"></i></div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Bicol Express Cake</h3>
+                        <p>Tita's Pastries</p>
+                        <div class="price">₱280</div>
+                        <button class="add-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promo Banner -->
+    <section class="promo-banner">
+        <div class="container">
+            <div class="promo-content">
+                <h2>Free Delivery in Calabanga!</h2>
+                <p>Orders above ₱500 get free delivery within Calabanga area.</p>
+                <a href="#shops" class="cta-button">Start Shopping</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About CALA-CESTA</h2>
+                    <p>CALA-CESTA is a web-based food ordering and delivery transaction system dedicated to promoting the rich local products of Calabanga, Camarines Sur. We connect local sellers with customers who appreciate authentic Filipino delicacies, handicrafts, and souvenirs.</p>
+                    <div class="stats">
+                        <div class="stat">
+                            <h3>50+</h3>
+                            <p>Local Sellers</p>
+                        </div>
+                        <div class="stat">
+                            <h3>200+</h3>
+                            <p>Products</p>
+                        </div>
+                        <div class="stat">
+                            <h3>1,500+</h3>
+                            <p>Happy Customers</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1512568400610-42fe160c461e?w=500&h=400&fit=crop" alt="Calabanga Market">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Address</h3>
+                            <p>Calabanga Public Market, Camarines Sur</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>+63 912 345 6789</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>hello@cala-cesta.com</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="cta-button">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shopping Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h3>My Cart</h3>
+                <span class="close-cart" id="closeCart">&times;</span>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <p>Your cart is empty</p>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <strong>Total: ₱<span id="cartTotal">0</span></strong>
+                </div>
+                <button class="checkout-btn">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobileMenuOverlay"></div>
+
+    <!-- LOGIN MODAL - FIXED -->
+    <div class="auth-modal" id="authModal">
+        <div class="auth-content">
+            <div class="auth-tabs">
+                <button class="tab-btn active" data-tab="login">Login</button>
+                <button class="tab-btn" data-tab="register">Register</button>
+            </div>
+            
+            <!-- Login Form -->
+            <form class="auth-form" id="loginForm">
+                <input type="email" name="email" placeholder="Email Address" required>
+                <input type="password" name="password" placeholder="Password" required>
+                <button type="submit" class="auth-submit">
+                    <span class="button-text">Login</span>
+                    <span class="button-loading hidden">
+                        
+                    </span>
+                </button>
+            </form>
+            
+            <!-- Register Form -->
+            <form class="auth-form hidden" id="registerForm">
+                <input type="text" name="fullName" placeholder="Full Name" required>
+                <input type="email" name="email" placeholder="Email Address" required>
+                <input type="password" name="password" placeholder="Password (min 6 chars)" required>
+                <button type="submit" class="auth-submit">
+                    <span class="button-text">Create Account</span>
+                    <span class="button-loading hidden">
+                        
+                    </span>
+                </button>
+            </form>
+            
+            <button class="close-auth" id="closeAuth">&times;</button>
+        </div>
+    </div>
+
+    <!-- SINGLE SCRIPT - ALL FUNCTIONALITY -->
+    <script type="module" src="/js/script.js"></script>
+</body>
+</html>
